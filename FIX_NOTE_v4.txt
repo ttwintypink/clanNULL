@@ -1,0 +1,1 @@
+v4 fix: NULL and FUN NULL are enforced as mutually exclusive in public guild. /syncall now checks all non-bot members in public guild.

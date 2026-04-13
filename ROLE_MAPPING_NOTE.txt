@@ -1,0 +1,8 @@
+Updated role mapping:
+Private NULL: 1492607959870607489
+Public NULL: 1351893639978287114
+Public FUN NULL: 1492630420850737182
+
+Logic:
+- If user exists in private guild and has private NULL role -> assign public NULL and remove public FUN NULL.
+- Otherwise assign public FUN NULL and remove public NULL.
